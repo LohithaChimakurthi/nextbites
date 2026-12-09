@@ -50,7 +50,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
           </ul>
         </section>
         <section className="detail-panel">
-          <span className="eyebrow section-eyebrow">LET'S GET COOKING</span>
+          <span className="eyebrow section-eyebrow">LET&apos;S GET COOKING</span>
           <h2>Steps</h2>
           <ol>
             {recipe.steps.map((step, index) => (
