@@ -1,6 +1,6 @@
 "use client";
 
-export default function Error({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
+export default function Error({ reset }: { error: Error & { digest?: string }; reset: () => void }) {
   return (
     <main className="state-page">
       <div className="state-mark" aria-hidden="true">!</div>
