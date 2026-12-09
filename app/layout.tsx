@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites — Find your next favorite",
-  description: "Fresh inspiration for what to cook next. Explore easy, delicious recipes on NextBites."
+  title: "NextBites | Fresh Recipe Inspiration",
+  description: "Discover easy, delicious recipes on NextBites. Search fresh ideas, explore ingredients, and follow simple cooking steps."
 };
 
 function NavBar() {
   return (
     <header className="site-header">
       <nav className="nav-shell" aria-label="Main navigation">
-        <a className="brand" href="/" aria-label="NextBites home">
+        <Link className="brand" href="/" aria-label="NextBites home">
           <span className="brand-mark" aria-hidden="true">N</span>
           <span>next<span className="brand-accent">bites</span></span>
-        </a>
+        </Link>
         <div className="nav-links">
-          <a className="nav-link active" href="/">Discover</a>
-          <a className="nav-link" href="#recipes">Recipes</a>
-          <a className="nav-cta" href="#recipes">Explore recipes <span aria-hidden="true">↗</span></a>
+          <Link className="nav-link active" href="/">Discover</Link>
+          <Link className="nav-link" href="/#recipes">Recipes</Link>
+          <Link className="nav-cta" href="/#recipes">Explore recipes <span aria-hidden="true">↗</span></Link>
         </div>
       </nav>
     </header>
@@ -32,7 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         <footer className="site-footer">
           <div className="footer-inner">
-            <a className="brand footer-brand" href="/"><span className="brand-mark" aria-hidden="true">N</span><span>next<span className="brand-accent">bites</span></span></a>
+            <Link className="brand footer-brand" href="/"><span className="brand-mark" aria-hidden="true">N</span><span>next<span className="brand-accent">bites</span></span></Link>
             <p>Good food. Good mood. Made with care.</p>
             <span>© 2026 NextBites</span>
           </div>
