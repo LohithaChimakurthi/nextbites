@@ -9,7 +9,7 @@ export default function Home() {
           <div className="hero-copy">
             <span className="eyebrow"><span className="eyebrow-dot" /> YOUR DAILY DOSE OF DELICIOUS</span>
             <h1>Find your next<br /><span>favorite bite.</span></h1>
-            <p>Simple ingredients, fresh inspiration, and recipes worth sharing. Let's make something wonderful.</p>
+            <p>Simple ingredients, fresh inspiration, and recipes worth sharing. Let&apos;s make something wonderful.</p>
             <a className="hero-button" href="#recipes">Explore recipes <span aria-hidden="true">↓</span></a>
           </div>
           <div className="hero-art" aria-label="A delicious table of fresh food" role="img">
