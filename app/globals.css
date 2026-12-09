@@ -107,3 +107,16 @@ a { color: inherit; text-decoration: none; }
   .detail-columns { margin-top: 28px; }
   .detail-panel { padding: 23px; }
 }
+
+
+/* Part 3: loading, not-found, and error recovery states */
+.state-page { min-height: 58vh; max-width: 720px; margin: 0 auto; padding: 90px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.state-mark { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: #eef1e6; color: var(--green); font-family: 'Playfair Display', Georgia, serif; font-size: 32px; margin-bottom: 18px; }
+.state-page h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(32px, 5vw, 46px); margin: 0 0 12px; }
+.state-page p { max-width: 460px; color: var(--muted); font-size: 14px; line-height: 1.8; margin: 0 0 24px; }
+.state-button { border: 0; border-radius: 5px; background: var(--green); color: #fff; display: inline-flex; align-items: center; justify-content: center; padding: 13px 19px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; transition: background .2s, transform .2s; }
+.state-button:hover { background: var(--green-dark); transform: translateY(-2px); }
+.loading-bar { width: min(260px, 80%); height: 5px; overflow: hidden; border-radius: 5px; background: #e6eadc; position: relative; }
+.loading-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: 45%; border-radius: inherit; background: #91a95b; animation: loading-slide 1.2s ease-in-out infinite alternate; }
+@keyframes loading-slide { from { transform: translateX(0); } to { transform: translateX(125%); } }
+@media (prefers-reduced-motion: reduce) { .loading-bar::after { animation: none; width: 100%; } }
