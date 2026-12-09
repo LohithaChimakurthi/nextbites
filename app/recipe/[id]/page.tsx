@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getRecipe } from "../../data/recipes";
+import { getRecipe, recipes } from "../../data/recipes";
+
+export function generateStaticParams() {
+  return recipes.map((recipe) => ({ id: recipe.id }));
+}
 
 type RecipePageProps = {
   params: Promise<{ id: string }>;
@@ -35,7 +39,6 @@ export default async function RecipePage({ params }: RecipePageProps) {
           </div>
         </div>
       </div>
-
       <div className="detail-columns">
         <section className="detail-panel">
           <span className="eyebrow section-eyebrow">WHAT YOU NEED</span>
